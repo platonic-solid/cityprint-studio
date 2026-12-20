@@ -50,7 +50,7 @@ Studio White, one filament, with 1,070 LiDAR roof planes:
 
 ## Use a packaged build
 
-Prebuilt macOS arm64 releases are published on the GitHub Releases page when available. Builds are ad-hoc signed but not notarised. On another Mac, right-click → Open the first time. The app stores its cache under `~/Library/Application Support/studio.cityprint.app/cache`.
+Prebuilt macOS arm64 releases are published on the [GitHub Releases page](https://github.com/platonic-solid/cityprint-studio/releases). Builds are ad-hoc signed but not notarised. On another Mac, right-click → Open the first time. The app stores its cache under `~/Library/Application Support/studio.cityprint.app/cache`.
 
 On first launch it opens on a 1 km circle over The Annex in Toronto, matching the example area from the original inspiration. Press **Generate model** (⌘↵).
 
