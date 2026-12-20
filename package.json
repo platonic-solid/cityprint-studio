@@ -1,0 +1,62 @@
+{
+  "name": "cityprint-studio",
+  "version": "0.1.0",
+  "description": "Local-first studio for turning any place into a multicolour 3D-printable city model.",
+  "main": "out/main/index.js",
+  "author": "CityPrint Studio",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/platonic-solid/cityprint-studio.git"
+  },
+  "homepage": "https://github.com/platonic-solid/cityprint-studio#readme",
+  "bugs": {
+    "url": "https://github.com/platonic-solid/cityprint-studio/issues"
+  },
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "test": "vitest run",
+    "cli": "tsx src/cli/index.ts",
+    "sign": "codesign --force --deep --sign - \"release/mac-arm64/Cityprint Studio.app\"",
+    "pack": "electron-vite build && electron-builder --dir && pnpm run sign",
+    "dist": "electron-vite build && electron-builder --mac dmg",
+    "city": "tsx src/cli/index.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "fflate": "^0.8.2",
+    "pngjs": "^7.0.0",
+    "geotiff": "^3.0.5",
+    "proj4": "^2.23.0"
+  },
+  "devDependencies": {
+    "@electron/asar": "^4.3.2",
+    "@types/earcut": "^3.0.0",
+    "@types/node": "^22.10.2",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "@types/three": "^0.172.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "delaunator": "^5.0.1",
+    "earcut": "^3.0.1",
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^3.0.0",
+    "lucide-react": "^0.468.0",
+    "maplibre-gl": "^5.1.0",
+    "polygon-clipping": "^0.15.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.172.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8",
+    "zustand": "^5.0.2"
+  }
+}

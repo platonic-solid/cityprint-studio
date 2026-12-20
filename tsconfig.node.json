@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "types": ["node"],
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "noEmit": true
+  },
+  "include": ["electron.vite.config.ts", "src/main/**/*", "src/preload/**/*", "src/shared/**/*", "src/cli/**/*", "src/renderer/src/model/geo.ts", "src/renderer/src/model/mesh.ts", "src/renderer/src/model/parseOsm.ts", "src/renderer/src/model/generate.ts", "src/renderer/src/exporters/threeMf.ts", "src/renderer/src/exporters/stl.ts"]
+}

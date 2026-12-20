@@ -1,0 +1,39 @@
+appId: studio.cityprint.app
+productName: Cityprint Studio
+copyright: Cityprint Studio. Map data © OpenStreetMap contributors (ODbL).
+directories:
+  output: release
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+asar: true
+asarUnpack:
+  - node_modules/pngjs/**/*
+mac:
+  category: public.app-category.graphics-design
+  identity: null
+  target:
+    - target: dmg
+      arch:
+        - arm64
+  icon: build/icon.icns
+  darkModeSupport: false
+  hardenedRuntime: false
+  gatekeeperAssess: false
+  entitlementsInherit: null
+dmg:
+  title: Cityprint Studio
+  artifactName: Cityprint-Studio-${version}-${arch}.${ext}
+  window:
+    width: 600
+    height: 420
+  contents:
+    - x: 160
+      y: 200
+      type: file
+    - x: 440
+      y: 200
+      type: link
+      path: /Applications
+npmRebuild: false

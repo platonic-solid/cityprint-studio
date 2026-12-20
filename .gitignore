@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# build output
+out/
+release/
+dist/
+*.tsbuildinfo
+
+# local caches, app profiles and test captures
+.cache-*/
+.cityprint-cache/
+.userdata/
+.hidden-userdata/
+.packaged-userdata/
+.*-vis/
+captures/
+captures-packaged/
+test-output/
+*.log
+
+# local environment / editor files
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+
+# python scratch files
+__pycache__/
+*.py[cod]
