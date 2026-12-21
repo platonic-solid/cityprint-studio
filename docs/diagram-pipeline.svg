@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 760" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t2 d2">
+  <title id="t2">From a place on the map to a 3D-printable city</title>
+  <desc id="d2">Six steps: search a place, choose the area, fetch map and height data, build the model, preview and colour it, then export a 3MF, STL or GLB file.</desc>
+  <rect width="1260" height="760" fill="#faf8f3"/>
+  <text x="44" y="48" font-size="26" font-weight="700" fill="#1d2733">From a place on the map to a 3D-printable city</text>
+  <text x="44" y="72" font-size="14" fill="#5b6570">Cityprint Studio runs entirely on this Mac: fetch map + height data → build geometry in a Web Worker → export a print-ready file.</text>
+
+  <!-- steps -->
+  <g>
+    <rect x="44" y="104" width="620" height="58" rx="11" fill="#fff" stroke="#d8d2c4"/>
+    <text x="64" y="129" font-size="14" font-weight="700" fill="#c8553d">① SEARCH</text>
+    <text x="64" y="149" font-size="12.5" fill="#33414d">town, address, landmark, coordinate pair, or a pasted Apple / Google / OpenStreetMap share link</text>
+    <path d="M354 162 v14" stroke="#9aa3ab" stroke-width="2" marker-end="url(#arr)"/>
+
+    <rect x="44" y="176" width="620" height="58" rx="11" fill="#fff" stroke="#d8d2c4"/>
+    <text x="64" y="201" font-size="14" font-weight="700" fill="#c8553d">② FRAME</text>
+    <text x="64" y="221" font-size="12.5" fill="#33414d">rectangle · rounded · circle · hexagon — rotate and resize on the map, or type exact ground size</text>
+    <path d="M354 234 v14" stroke="#9aa3ab" stroke-width="2" marker-end="url(#arr)"/>
+
+    <rect x="44" y="248" width="620" height="58" rx="11" fill="#fff" stroke="#d8d2c4"/>
+    <text x="64" y="273" font-size="14" font-weight="700" fill="#c8553d">③ FETCH</text>
+    <text x="64" y="293" font-size="12.5" fill="#33414d">map features + terrain heights from free public sources; cached locally so a rebuild is fast</text>
+    <path d="M354 306 v14" stroke="#9aa3ab" stroke-width="2" marker-end="url(#arr)"/>
+
+    <rect x="44" y="320" width="620" height="58" rx="11" fill="#fff" stroke="#d8d2c4"/>
+    <text x="64" y="345" font-size="14" font-weight="700" fill="#c8553d">④ BUILD</text>
+    <text x="64" y="365" font-size="12.5" fill="#33414d">terrain, buildings, roads, rail, land cover, water and procedural trees — watertight mesh in a Web Worker</text>
+    <path d="M354 378 v14" stroke="#9aa3ab" stroke-width="2" marker-end="url(#arr)"/>
+
+    <rect x="44" y="392" width="620" height="58" rx="11" fill="#fff" stroke="#d8d2c4"/>
+    <text x="64" y="417" font-size="14" font-weight="700" fill="#c8553d">⑤ PREVIEW &amp; COLOUR</text>
+    <text x="64" y="437" font-size="12.5" fill="#33414d">spin the actual mesh, toggle parts, read mesh stats, colour each part / pick Studio White or a palette</text>
+    <path d="M354 450 v14" stroke="#9aa3ab" stroke-width="2" marker-end="url(#arr)"/>
+
+    <rect x="44" y="464" width="620" height="62" rx="11" fill="#fff8f4" stroke="#e2b29f"/>
+    <text x="64" y="489" font-size="14" font-weight="700" fill="#c8553d">⑥ EXPORT &amp; PRINT</text>
+    <text x="64" y="509" font-size="12.5" fill="#33414d">3MF (one object per colour) · STL per colour (zip) · single STL · GLB for Blender · .cityprint project</text>
+    <text x="64" y="521" font-size="11.5" fill="#6b7580">or use the repeatable headless command line for batch work</text>
+  </g>
+
+  <!-- data source panel -->
+  <rect x="704" y="104" width="512" height="420" rx="16" fill="#1f2933"/>
+  <text x="730" y="138" font-size="15" font-weight="700" fill="#fff">Where the numbers come from</text>
+
+  <g font-size="12.5">
+    <rect x="726" y="154" width="468" height="58" rx="9" fill="#2c3a47"/>
+    <text x="742" y="176" font-weight="700" fill="#fff">OpenStreetMap + Mapzen Terrarium</text>
+    <text x="742" y="196" fill="#c6d2dc">buildings, roads, railways, parks, land cover, water; elevation tiles</text>
+
+    <rect x="726" y="222" width="468" height="58" rx="9" fill="#2c3a47"/>
+    <text x="742" y="244" font-weight="700" fill="#fff">City of Toronto 3D Massing (OGL-Toronto)</text>
+    <text x="742" y="264" fill="#c6d2dc">measured building heights, Toronto only — 78 MB first download, then cached</text>
+
+    <rect x="726" y="290" width="468" height="58" rx="9" fill="#2c3a47"/>
+    <text x="742" y="312" font-weight="700" fill="#fff">HRDEM LiDAR — TRCA/GTA 2023 (experimental)</text>
+    <text x="742" y="332" fill="#c6d2dc">1 m DSM/DTM: measured ground + roof heights; closes gaps where OSM is flat</text>
+
+    <rect x="726" y="358" width="468" height="58" rx="9" fill="#2c3a47"/>
+    <text x="742" y="380" font-weight="700" fill="#fff">Microsoft global heights (CDLA) — optional</text>
+    <text x="742" y="400" fill="#c6d2dc">explicit opt-in elsewhere; coverage and tile size vary by region</text>
+  </g>
+  <text x="730" y="438" font-size="12" fill="#c6d2dc">A Local scan reference (Polycam GLB/OBJ/PLY/STL) can be aligned against the model.</text>
+  <text x="730" y="458" font-size="12" fill="#c6d2dc">Everything is cached under</text>
+  <text x="730" y="476" font-size="11.5" fill="#9fb4c7" font-family="Menlo, monospace">~/Library/Application Support/studio.cityprint.app/cache</text>
+  <text x="730" y="504" font-size="12" fill="#9fb4c7">No upload, no quota, no account. First data fetch per area needs the internet.</text>
+
+  <!-- note strip -->
+  <rect x="704" y="540" width="512" height="76" rx="12" fill="#eef3f8" stroke="#c9d6e2"/>
+  <text x="726" y="566" font-size="13" font-weight="700" fill="#1d3b57">What it is not</text>
+  <text x="726" y="586" font-size="12.5" fill="#33414d">Not a website wrapper: no upload/download quota. Not a CAD app.</text>
+  <text x="726" y="604" font-size="12.5" fill="#33414d">macOS Apple Silicon; needs a slicer + 3D printer to go from file to object.</text>
+
+  <rect x="44" y="556" width="620" height="60" rx="12" fill="#f4f1e8" stroke="#d8d2c4"/>
+  <text x="64" y="580" font-size="12.5" fill="#33414d"><tspan font-weight="700">Measured roofs (experimental):</tspan> optional Roofer server pass for HRDEM-covered buildings</text>
+  <text x="64" y="600" font-size="12.5" fill="#33414d">→ LoD2.2 / LoD1.3 roof shapes. Requires the separate GPL Roofer service.</text>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#9aa3ab"/>
+    </marker>
+  </defs>
+</svg>

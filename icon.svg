@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Cityprint Studio">
+  <rect width="128" height="128" rx="28" fill="#1d242c"/>
+  <path d="M64 54 114 82 64 110 14 82z" fill="#e9dcc4"/>
+  <path d="M64 24 82 34 64 44 46 34z" fill="#f08a6a"/>
+  <path d="M46 34 64 44v28L46 62z" fill="#c8553d"/>
+  <path d="M64 44l18-10v28L64 72z" fill="#a8432f"/>
+  <path d="M34 52 18 60v40l16 8z" fill="#c8553d"/>
+  <path d="M34 52l16 8v40l-16-10z" fill="#a8432f"/>
+  <path d="M34 52l-16 8 16 8 16-8z" fill="#f08a6a"/>
+  <path d="M92 48 72 58v42l20 8z" fill="#c8553d"/>
+  <path d="M92 48l20 10v38l-20-8z" fill="#a8432f"/>
+  <path d="M92 48 72 58l20 10 20-10z" fill="#f08a6a"/>
+  <path d="M74 76l16 8v18l-16-8z" fill="#3f7d4e"/>
+</svg>

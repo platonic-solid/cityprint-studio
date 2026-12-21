@@ -1,5 +1,8 @@
 # Cityprint Studio
 
+> **New here?** Read the [plain-English explainer](EXPLAINER.md) — the big picture, diagrams and screenshots — or the [agent notes](AGENTS.md).
+
+
 **A local-first desktop studio for turning any place into a watertight, multicolour 3D-printable city model.**
 
 Cityprint is a standalone macOS app inspired by browser city-model generators, built for people who want:
